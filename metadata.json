@@ -1,0 +1,6 @@
+{
+  "name": "Aditya & Sarah — Private Digital Wedding Invitation",
+  "description": "Private editorial digital wedding invitation with personalized guest pass, QR check-in, RSVP, digital wedding gift, and guestbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

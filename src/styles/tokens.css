@@ -1,0 +1,25 @@
+:root {
+  /* Primary Palette */
+  --color-ivory: #F8F5F0;
+  --color-cream: #F1EAE0;
+  --color-beige: #E6D9C8;
+  --color-champagne: #C7A982;
+
+  /* Secondary Palette */
+  --color-dusty-rose: #C9A7A1;
+  --color-muted-sage: #A6AA98;
+
+  /* Text Palette */
+  --color-deep-brown: #40352F;
+  --color-soft-charcoal: #514A45;
+  --color-white: #FFFFFF;
+
+  /* Hairlines & Surfaces */
+  --color-hairline: rgba(64, 53, 47, 0.12);
+  --color-hairline-strong: rgba(64, 53, 47, 0.22);
+
+  /* Typography */
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: "Great Vibes", cursive;
+}
